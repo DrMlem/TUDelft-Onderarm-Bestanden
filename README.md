@@ -5,6 +5,7 @@ ForearmV1: Eerste design, problemen lagen in fout gemaakte mounts voor servo mot
 
 ForearmV2: Tweede design, hierbij is er een aparte wrist connector gemaakt waarbij de 25kg servo motor direct in kan, dit deel heeft ook kanalen voor de tendons. De verbeterde design bevat ook een electronics bay voor de ESP32, step down Buck converter en de servo controller board. In termen van functionaliteit en uiterlijk is dit design veel beter. Dit komt grotendeels doordat ik meer tijd had om eraan te werken.
 
+___________________________________________________________________________________________________________________________________________
 
 English:
 Hello, this repository contains the two design phases for my forearm project. The design is made to work with the public InMoov left hand files.
