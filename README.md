@@ -1,5 +1,5 @@
 Nederlands:
-Hallo, in deze repo staan de twee ontwerpfasen van mijn onderarm design. 
+Hallo, in deze repo staan de twee ontwerpfasen van mijn onderarm design. De design is gemaakt om te werken met de openbare InMoov linker hand bestanden.
 
 ForearmV1: Eerste design, problemen lagen in fout gemaakte mounts voor servo motoren, het vast maken van de rest van de hand bleek ook ingewikkeld te zijn.
 
@@ -7,7 +7,7 @@ ForearmV2: Tweede design, hierbij is er een aparte wrist connector gemaakt waarb
 
 
 English:
-Hello, this repository contains the two design phases for my forearm project.
+Hello, this repository contains the two design phases for my forearm project. The design is made to work with the public InMoov left hand files.
 
 ForearmV1: The initial design; issues included incorrectly made mounts for the servomotors, and the sheer scale of the rest of the hand also proved to be complicated.
 
